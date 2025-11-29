@@ -1,0 +1,17 @@
+name: "Allocater Station [USELESS]"
+description: ""
+type: GenericCrafter
+size: 1
+health: 240
+requirements: [
+    form/60
+]
+craftTime: 100
+consumes: {
+  items: [
+    form/2
+    data/4
+  ]
+}
+outputItem: algorithm/1
+category: crafting

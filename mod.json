@@ -1,0 +1,11 @@
+name: clpsl
+displayName: "Collapsal"
+subtitle: "Access granted. | v1"
+description:"A unique, but simple and stylish RTS focused mod. Less logistics, more combat.
+
+Version v1"
+author: "Adrift, Molten"
+repo: "GMugXD/collapsal"
+minGameVersion: 143
+version: 1
+hidden: false

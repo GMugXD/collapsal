@@ -1,0 +1,12 @@
+name: Gateway Entry Pad
+description: Allows units to enter a gateway.
+type: PayloadConveyor
+health: 240
+size: 1
+
+maxPayloadSize: 1
+
+category: units
+requirements: [
+  form/50
+]

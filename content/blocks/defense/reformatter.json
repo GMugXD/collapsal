@@ -1,0 +1,17 @@
+name: "Reformatter Installation"
+description: "Reweaves Form into damaged structures in order to repair them."
+type: MendProjector
+
+health: 240
+
+reload: 300
+range: 35
+baseColour: aaaaffff
+healPercent: 5
+
+requirements: [
+  form/60
+]
+size: 1
+category: effect
+

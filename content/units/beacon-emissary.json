@@ -1,0 +1,66 @@
+type: mech
+name: Beacon Emissary
+
+health: 120
+speed: 2
+fogRadius: 8
+itemCapacity: 10
+
+hovering: false
+hoverable: false
+faceTarget: true
+shadowElevation: 0.1
+mechFrontSway: 0
+mechSideSway: 0
+mechStride: 0
+drag: 0.05
+outlines: false
+rotateSpeed: 4.5
+accel: 0.1
+groundLayer: 60
+hitSize: 8
+physics: false
+useEngineElevation: false
+lowAltitude: false
+canDrown: false
+
+buildSpeed: 1
+buildBeamOffset: 1
+rotateToBuilding: true
+buildRange: 100
+
+mineSpeed: 1
+mineRange: 100
+mineBeamOffset: 0
+mineFloor: true
+mineTier: 1
+
+parts: [
+  {
+    type: HoverPart
+    x: 0
+    y: 0
+    mirror: true
+    radius: 16
+    phase: 90
+    stroke: 2
+    layerOffset: -0.001
+    color: ffffff
+  }
+]
+abilities: [
+    {
+    type: MoveEffectAbility
+    effect: missileTrailShort
+    minVelocity: 0.1
+    teamColor: true
+    effectParam: 3
+    interval: 8
+    x: 0
+    y: -8
+}
+]
+trailColor: ffffff
+trailLength: 16
+
+researchCostMultiplier: 0.2

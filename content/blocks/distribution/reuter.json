@@ -1,0 +1,14 @@
+name: "Reuter Point"
+description: ""
+type: Router
+
+size: 1
+health: 120
+itemCapacity: 1
+speed: 20
+
+requirements: [
+    form/40
+]
+
+category: distribution

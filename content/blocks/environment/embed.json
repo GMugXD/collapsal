@@ -1,0 +1,5 @@
+type: Floor
+name: Simulated Embed
+variants: 3
+isLiquid: true
+cacheLayer: water

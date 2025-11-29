@@ -1,0 +1,65 @@
+generator: "PlanetGenerator"
+solarSystem: sun
+parent: sun
+orbitRadius: 1000.51
+
+startSector: 3
+clearSectorOnLose: true
+allowLaunchSchematics: false
+allowLaunchToNumbered: false
+allowLaunchLoadout: false
+allowSectorInvasion: false
+hasAtmosphere: true
+bloom: false
+visible: true
+updateLighting: false
+defaultCore: clpsl-beacon
+sectorSize: 2
+radius: 1.2
+bloom: true
+
+startSector: 2
+iconColor: ffffff
+
+accessible: true
+alwaysUnlocked: true
+itemWhitelist: [
+	form
+]
+
+mesh: [
+	{
+		type: NoiseMesh
+		planet: collapsal
+		divisions: 9
+   seed: 10
+		radius: 1.1
+		color1: 303035
+		color2: 202025
+		octaves: 8
+		persistence: 0.6
+		mag: 1.3
+		scl: 14
+	}
+]
+cloudMesh: [
+ {
+   type: HexSkyMesh
+   planet: collapsal
+   speed: 0.5
+   radius: 0.276
+   divisions: 3
+   color: 3c4448
+   octaves: 7
+   persistence: 1.5
+   scl: 3
+   thresh: 0.01
+  }
+]
+
+research: {
+	planet: collapsal
+	root: true
+	requiresUnlock: false
+	name: "Collapsal Simulacrum"
+}

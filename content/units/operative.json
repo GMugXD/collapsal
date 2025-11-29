@@ -1,0 +1,70 @@
+type: mech
+name: Operative
+
+health: 120
+speed: 1
+
+fogRadius: 15
+range: 150
+
+hovering: true
+hoverable: true
+faceTarget: true
+shadowElevation: 0.1
+mechFrontSway: 0
+mechSideSway: 0
+mechStride: 0
+drag: 0.075
+outlines: false
+rotateSpeed: 4.5
+accel: 0.1
+groundLayer: 60
+hitSize: 8
+itemCapacity: 0
+useEngineElevation: false
+lowAltitude: false
+canDrown: false
+parts: [
+  {
+    type: HoverPart
+    x: 0
+    y: 0
+    mirror: true
+    radius: 16
+    phase: 90
+    stroke: 2
+    layerOffset: -0.001
+    color: aaffaaff
+  }
+]
+abilities: [
+    {
+    type: MoveEffectAbility
+    effect: missileTrailShort
+    minVelocity: 0.1
+    teamColor: true
+    effectParam: 3
+    interval: 8
+    x: 0
+    y: -8
+}
+]
+weapons: [
+   {
+   type: RepairBeamWeapon
+   name: operative-weapon
+   x: 0
+   y: 0
+   range: 30
+   repairSpeed: 0.05
+   targetUnits: true
+   targetBuildings: true
+   bullet: {
+      maxRange: 30
+   }
+}
+]
+trailColor: aaffaa
+trailLength: 16
+
+researchCostMultiplier: 0.2

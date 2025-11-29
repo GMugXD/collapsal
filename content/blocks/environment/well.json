@@ -1,0 +1,4 @@
+type: OreBlock
+name: Simulated Well
+itemDrop: form
+variants: 1

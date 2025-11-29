@@ -1,0 +1,15 @@
+name: "Underflux Point"
+description: ""
+type: OverflowGate
+
+size: 1
+health: 120
+itemCapacity: 1
+speed: 20
+invert: true
+
+requirements: [
+    form/40
+]
+
+category: distribution

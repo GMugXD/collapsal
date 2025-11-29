@@ -1,0 +1,12 @@
+name: "Barrier Installation"
+description: "A defensive installation, made from layers of Form. Seeks to protect other installations, acting as a buffer — otherwise known as armour."
+type: Wall
+
+health: 300
+
+requirements: [
+  form/30
+]
+size: 1
+category: defense
+

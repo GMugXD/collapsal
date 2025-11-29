@@ -1,0 +1,4 @@
+type: StaticWall
+name: Deny Access
+variants: 1
+hasShadow: false

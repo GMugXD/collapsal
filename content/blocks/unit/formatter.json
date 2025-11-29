@@ -1,0 +1,47 @@
+name: Formatter Manifest
+description: Weaves Form into functioning sets of code to create units, necessary for conquest.
+type: UnitFactory
+health: 240
+size: 1
+
+plans: [
+  {
+    unit: combatant
+    requirements: [
+      form/40
+    ]
+    time: 1800
+  }
+  {
+    unit: operative
+    requirements: [
+      form/45
+    ]
+    time: 1800
+  }
+  {
+    unit: specialist
+    requirements: [
+      form/35
+    ]
+    time: 1800
+  }
+  {
+    unit: upholder
+    requirements: [
+      form/40
+    ]
+    time: 1800
+  }
+  {
+    unit: striker 
+    requirements: [
+      form/35
+    ]
+    time: 1800
+  }
+]
+category: units
+requirements: [
+  form/50
+]

@@ -1,0 +1,15 @@
+name: "Accumulator Station [USELESS]"
+description: ""
+type: GenericCrafter
+size: 1
+health: 240
+requirements: [
+    form/60
+]
+craftTime: 300
+consumes: {
+  items: [
+  ]
+}
+outputItem: data/1
+category: crafting

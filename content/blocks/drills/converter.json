@@ -1,0 +1,18 @@
+name: "Converter Installation"
+description: "Harnasses the untapped energy in the well, reformatting it into pure Form. Essential for the growth and development of your colony."
+type: Drill
+size: 1
+health: 240
+requirements: [
+    form/20
+]
+drawMineItem: false
+rotateSpeed: 0
+drillTime: 120
+itemCapacity: 1
+tier: 1
+updateEffect: pulverizeMedium
+drillEffect: mineBig
+
+category: production
+

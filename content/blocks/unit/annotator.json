@@ -1,0 +1,10 @@
+name: "Annotator Manifest [DEFUNCT]"
+description: ""
+type: Reconstructor
+health: 240
+size: 1
+
+category: units
+requirements: [
+  form/50
+]

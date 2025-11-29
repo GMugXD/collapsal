@@ -1,0 +1,16 @@
+name: "Beacon Installation"
+description: "The central command point of any colony. Protect at all costs, and seek to decentralise via acquiring/manifesting more beacons."
+type: CoreBlock
+size: 1
+health: 500
+unitType: beacon-emissary
+incinerateNonBuildable: true
+category: effect
+squareSprite: false
+itemCapacity: 80
+unitCapModifier: 5
+hasShadow: false
+buildVisibility: shown
+requirements: [
+   form/100
+]

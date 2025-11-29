@@ -1,0 +1,78 @@
+type: mech
+name: Specialist
+
+health: 160
+speed: 1.25
+fogRadius: 18
+range: 180
+
+hovering: true
+hoverable: true
+faceTarget: true
+shadowElevation: 0.1
+mechFrontSway: 0
+mechSideSway: 0
+mechStride: 0
+drag: 0.05
+outlines: false
+rotateSpeed: 6
+accel: 1
+groundLayer: 60
+hitSize: 8
+itemCapacity: 0
+useEngineElevation: false
+lowAltitude: false
+canDrown: false
+parts: [
+  {
+    type: HoverPart
+    x: 0
+    y: 0
+    mirror: true
+    radius: 16
+    phase: 90
+    stroke: 2
+    layerOffset: -0.001
+    color: ffffaaff
+  }
+]
+abilities: [
+    {
+    type: MoveEffectAbility
+    effect: missileTrailShort
+    minVelocity: 0.1
+    teamColor: true
+    effectParam: 3
+    interval: 8
+    x: 0
+    y: -8
+}
+]
+weapons: [
+  {
+    x: 0
+    y: 0
+    name: combatant-weapon
+    reload: 18
+    range: 30
+    rotate: false
+    shootSound: blaster  
+    rotateSpeed: 2.5
+    bullet: {
+      type: BasicBulletType
+      damage: 10
+      sprite: clpsl-pew
+      width: 1
+      height: 40
+      speed: 6
+      lifetime: 5
+      frontColor: ffffaaff
+      backColor: ffffaaff
+    }
+  }
+]
+trailColor: ffffaaff
+trailLength: 16
+research: {
+}
+researchCostMultiplier: 0.2

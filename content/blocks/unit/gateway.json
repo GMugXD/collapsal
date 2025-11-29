@@ -1,0 +1,19 @@
+name: Gateway Installation
+description: Transports units to another Gateway.
+type: PayloadMassDriver
+health: 240
+size: 1
+
+reload: 1
+chargeTime: 1
+range: 100
+maxPayloadSize: 1
+rotateSpeed: 99999999
+
+shootEffect: none
+shootSound: respawn
+smokeEffect: lancerLaserShootSmoke
+category: units
+requirements: [
+  form/50
+]

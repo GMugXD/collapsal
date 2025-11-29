@@ -1,0 +1,29 @@
+name: "Reference Point"
+description: "The main method of transporting Form.
+
+Acts as a medium for spatial shortcuts, allowing harnessed Form to be compiled to the beacon instantaneously."
+type: MassDriver
+
+size: 1
+health: 120
+itemCapacity: 1
+
+requirements: [
+    form/10
+]
+
+range: 200
+rotateSpeed: 99999
+translation: 1
+minDistribute: 1
+knockback: 0
+reload: 1
+bulletSpeed: 99999
+bulletLifetime: 99999
+shootSound: respawn
+maxVolume: 0.01
+smokeEffect: lancerLaserShootSmoke
+receiveEffect: none
+shootEffect: none
+
+category: distribution

@@ -1,0 +1,17 @@
+name: "Perimeter Installation"
+description: "Projects a territory around itself, akin to a shield projector."
+type: ForceProjector
+
+health: 240
+sides: 100
+shieldRotation: 45
+radius: 35
+shieldHealth: 160
+regen: 0.02
+
+requirements: [
+  form/60
+]
+size: 1
+category: effect
+
